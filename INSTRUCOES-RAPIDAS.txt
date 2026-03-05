@@ -1,0 +1,102 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║                    🏪 MEU SUPER PRO - INSTRUÇÕES RÁPIDAS                     ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+📋 PRIMEIRA EXECUÇÃO
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Certifique-se de que tem instalado:
+   ✓ Node.js (https://nodejs.org/) - versão LTS
+   ✓ PostgreSQL (https://www.postgresql.org/download/)
+
+2. Execute o ficheiro "Instalar.bat" (duplo clique)
+   → Isto instala todas as dependências
+
+3. Execute o ficheiro "Iniciar-MeuSuperPro.bat" (duplo clique)
+   → Isto inicia a aplicação
+
+4. Na primeira execução, configure o PostgreSQL:
+   → Host: localhost
+   → Porta: 5432
+   → Base de dados: meusuperpro
+   → Utilizador: postgres
+   → Password: (a sua password do PostgreSQL)
+
+5. Aceda à aplicação:
+   → http://localhost:3001
+
+6. Login padrão:
+   → Utilizador: Admin
+   → Password: admin123
+
+
+🔐 WEBAUTHN (AUTENTICAÇÃO SEM PASSWORD)
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Faça login com password (primeira vez)
+2. Vá a "Configurações" → "Gestão de Utilizadores"
+3. Clique em "Registar Nova Credencial"
+4. Use o seu método biométrico:
+   → Windows: Windows Hello (PIN, facial, digital)
+   → Mac: Touch ID
+   → Android/iPhone: Impressão digital ou Face ID
+   → Chave de segurança: YubiKey, etc.
+
+Da próxima vez, pode fazer login apenas com biometria!
+
+
+📜 CERTIFICADOS DIGITAIS
+═══════════════════════════════════════════════════════════════════════════════
+
+Para assinar faturas digitalmente:
+
+1. Vá a "Certificados"
+2. Clique em "Gerar Certificado de Teste" (para testes)
+3. Ou configure o seu certificado qualificado:
+   → Cartão de Cidadão
+   → Chave Móvel Digital
+   → Certificado de entidade certificadora
+
+4. Para assinar uma fatura:
+   → Vá a "Certificados" → "Assinar Fatura"
+   → Selecione a fatura e o certificado
+   → Clique em "Assinar"
+
+
+💾 BACKUP
+═══════════════════════════════════════════════════════════════════════════════
+
+Para fazer backup dos dados:
+
+1. Vá a "Configurações" → "Backup e Restauração"
+2. Clique em "Exportar Backup"
+3. Guarde o ficheiro JSON num local seguro
+
+Para restaurar:
+1. Clique em "Importar Backup"
+2. Selecione o ficheiro de backup
+
+
+🛠️ RESOLUÇÃO DE PROBLEMAS
+═══════════════════════════════════════════════════════════════════════════════
+
+❌ "PostgreSQL não conectado"
+   → Verifique se o serviço PostgreSQL está em execução
+   → Painel de Controlo → Serviços → postgresql → Iniciar
+
+❌ "Porta 3001 em uso"
+   → Feche outras instâncias da aplicação
+   → Ou altere a porta no ficheiro server/index.js
+
+❌ "WebAuthn não funciona"
+   → Use Chrome, Edge, Safari ou Firefox atualizado
+   → Verifique se o dispositivo tem biometria configurada
+
+
+📞 SUPORTE
+═══════════════════════════════════════════════════════════════════════════════
+
+Para mais informações, consulte o ficheiro README.md
+
